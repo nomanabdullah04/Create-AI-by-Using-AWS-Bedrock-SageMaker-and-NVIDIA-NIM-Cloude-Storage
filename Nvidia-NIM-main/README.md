@@ -711,5 +711,4 @@ python -m pip install pypdf
 ## License
 
 This project is licensed under the GNU General Public License v3.0. See `LICENSE`.
-#   C r e a t e - A I - b y - U s i n g - A W S - B e d r o c k - S a g e M a k e r - a n d - N V I D I A - N I M - C l o u d e - S t o r a g e  
- 
+#
